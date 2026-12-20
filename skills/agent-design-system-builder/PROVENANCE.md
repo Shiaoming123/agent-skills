@@ -12,6 +12,5 @@ Public references are identified in `README.md` and
 respective owners. References are provided for attribution and further reading;
 they do not imply affiliation or endorsement.
 
-The current source is licensed under the MITNC-1.0 License in `LICENSE.md`. Git commit and
-tag evidence for this exact package is available in the local repository as the
-annotated tag `v0.1.2`.
+The current source is licensed under MITNC-1.0 as specified in `LICENSE.md`.
+The local annotated tag `v0.1.2` records the earlier MIT-licensed snapshot.
