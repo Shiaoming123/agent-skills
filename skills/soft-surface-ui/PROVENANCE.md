@@ -14,7 +14,7 @@ Shiaoming123 directed this original, AI-assisted implementation and Skill synthe
 
 `assets/example/assets/avatars.webp`, `boxes.webp`, `butterfly.webp`, `flower.webp`, `grass.webp`, `moss.webp`, `poster.webp`, `runner.webp` and `thumbs.webp` are small crops from the supplied reference screenshot. They are included to document this specific visual-recreation example at the user's request. They are not original artwork by this repository's maintainer, and no general redistribution or commercial-use license from their respective rights holders has been established.
 
-The package's MIT License applies to the original instructions, documentation and code only. It does **not** grant rights to these reference crops, any depicted branding, fonts, photography or other third-party works. Rights remain with their respective owners. Use separately licensed replacement images for other products or distributions that require such rights.
+The package's MITNC-1.0 License applies to the original instructions, documentation and code only. It does **not** grant rights to these reference crops, any depicted branding, fonts, photography or other third-party works. Rights remain with their respective owners. Use separately licensed replacement images for other products or distributions that require such rights.
 
 The full source video, original full screenshot, credentials, private hosting identity, and deployment configuration are not bundled. References do not imply affiliation or endorsement.
 

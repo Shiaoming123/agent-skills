@@ -4,7 +4,7 @@
 
 - 版本：`0.1.0`
 - 入口：[SKILL.md](SKILL.md)
-- 许可：原创代码与文档为 MIT；示例裁图除外，见 [来源说明](PROVENANCE.md)
+- 许可：原创代码与文档为 MITNC-1.0；示例裁图除外，见 [来源说明](PROVENANCE.md)
 
 ## 调用
 

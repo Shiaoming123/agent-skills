@@ -27,5 +27,5 @@ approval, reach, or legal compliance.
 
 ## License and provenance
 
-Copyright (c) 2026 Shiaoming123. Licensed under MIT; see `LICENSE.md`.
+Copyright (c) 2026 Shiaoming123. Licensed under MITNC-1.0; see `LICENSE.md`.
 See `AUTHORS.md` and `PROVENANCE.md` for authorship and source boundaries.

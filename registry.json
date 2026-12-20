@@ -6,28 +6,28 @@
       "name": "agent-design-system-builder",
       "path": "skills/agent-design-system-builder",
       "version": "0.1.2",
-      "license": "MIT",
+      "license": "MITNC-1.0",
       "status": "active"
     },
     {
       "name": "social-content-preflight",
       "path": "skills/social-content-preflight",
       "version": "0.1.2",
-      "license": "MIT",
+      "license": "MITNC-1.0",
       "status": "active"
     },
     {
       "name": "soft-surface-ui",
       "path": "skills/soft-surface-ui",
       "version": "0.1.0",
-      "license": "MIT",
+      "license": "MITNC-1.0",
       "status": "active"
     },
     {
       "name": "rsi-harness",
       "path": "skills/rsi-harness",
       "version": "0.2.0",
-      "license": "MIT",
+      "license": "MITNC-1.0",
       "status": "experimental"
     }
   ]
